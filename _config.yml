@@ -28,9 +28,9 @@ baseurl: ""
 url: "https://brathenning.github.io"
 
 # Social (First three Required)
-repo: "https://github.com/Brathenning/Signature-Sound-Vienna-.github.io"
+repo: "https://github.com/Brathenning/signature-sound-vienna.github.io"
 github_user: "Brathenning"
-github_repo: "Signature-Sound-Vienna-.github.io"
+github_repo: "signature-sound-vienna.github.io"
 github_branch: "master"
 
 # Optional: twitter, linkedin (shown in the footer)
