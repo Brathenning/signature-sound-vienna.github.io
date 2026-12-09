@@ -35,7 +35,7 @@
           {{ page.url | replace: "/", "" }} 
         {% endcapture %}
       
-        {% if currentpageversion == site.version_params.latest %}
+        {% if site.version_params.versioning != true or currentpageversion == site.version_params.latest %}
           {% assign versionlink = 'docs'  %}
         {% else %}
           {% assign versionlink = 'docs/' | append: site.version_params.version_dir | append: '/' | append: currentpageversion  %}

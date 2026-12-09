@@ -1,4 +1,9 @@
+# Top navigation. Use url for pages of this site, external_url for other sites.
+- title: Listen Here!
+  external_url: https://listen-here.mdw.ac.at
+- title: GitHub
+  external_url: https://github.com/signature-sound-vienna
+- title: Cheat sheet
+  url: docs/cheat-sheet
 - title: About
   url: about
-- title: Documentation
-  url: docs

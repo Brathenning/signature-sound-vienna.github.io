@@ -1,0 +1,9 @@
+{% comment %}
+  Visible placeholder for a screenshot or GIF that still has to be made.
+  Usage: {% include placeholder.html kind="GIF" text="Dragging a region across recordings" %}
+  Find all open placeholders with: grep -rn "placeholder.html" _docs
+{% endcomment %}
+<div class="media-placeholder">
+  <span class="media-placeholder__kind">{{ include.kind | default: "Screenshot" }}</span>
+  {{ include.text }}
+</div>

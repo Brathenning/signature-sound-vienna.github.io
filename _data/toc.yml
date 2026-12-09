@@ -1,25 +1,48 @@
-- title: Documentation
-  url: docs
+- title: Cheat sheet
+  url: docs/cheat-sheet
+
+- title: Getting started
+  url: docs/getting-started/
   links:
-    - title: "Getting Started"
-      url: "docs/getting-started"
-      children:
-        - title: Features
-          url: "docs/getting-started#getting-started"
-        - title: Development
-          url: "docs/getting-started#development"
-        - title: Customization
-          url: "docs/getting-started#customization"
-    - title: Versioning
-      url: "docs/versioning"
-    - title: "About"
-      url: "about"
-    - title: "News"
-      url: "news"
-- title: "Extras"
-  url: "docs/extras"
+    - title: Walkthrough
+      url: docs/getting-started/walkthrough
+    - title: Interface tour
+      url: docs/getting-started/interface-tour
+
+- title: User guide
+  url: docs/user-guide/
   links:
-    - title: Quizzes
-      url: "docs/extras/example-quiz"
-    - title: Tags Page
-      url: "tags"
+    - title: Loading and creating alignments
+      url: docs/user-guide/loading-and-creating
+    - title: The main view
+      url: docs/user-guide/main-view
+    - title: Markers and close listening
+      url: docs/user-guide/markers
+    - title: Recordings and groups
+      url: docs/user-guide/recordings-and-groups
+    - title: Annotations
+      url: docs/user-guide/annotations
+    - title: Score integration
+      url: docs/user-guide/score-integration
+    - title: Correcting an alignment
+      url: docs/user-guide/corrections
+    - title: Sharing on Solid
+      url: docs/user-guide/solid
+
+- title: Reference
+  url: docs/reference/
+  links:
+    - title: How alignment works
+      url: docs/reference/how-alignment-works
+    - title: Alignment file format
+      url: docs/reference/json-format
+    - title: Hosting audio
+      url: docs/reference/hosting-audio
+    - title: FAQ and troubleshooting
+      url: docs/reference/faq
+
+- title: Contributing
+  url: docs/contributing/
+
+- title: About
+  url: about/

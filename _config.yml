@@ -14,37 +14,33 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 
-title: Docsy Jekyll
-email: your-email@domain.com
-author: Dinosaur Avocado
-description: > # this means to ignore newlines until "baseurl:"
-  Write an awesome description for your new site here. You can edit this
-  line in _config.yml. It will appear in your document head meta (for
-  Google search results) and in your feed.xml site description.
+title: Listen Here!
+author: Signature Sound Vienna
+description: >
+  Documentation for Listen Here!, a web tool for comparing and annotating
+  different recordings of the same piece of music.
 
-# Add your baseurl here (your repository) but DO NOT CHANGE THE LINE NUMBER without editing .circleci/circle_urls.sh
-baseurl: "/docsy-jekyll" # the subpath of your site, e.g. /blog
+# Path of the site below the domain. Leave empty for local preview (http://localhost:4000/);
+# the GitHub Pages workflow (.github/workflows/pages.yml) sets the real path when deploying.
+baseurl: ""
 
-# This is mostly for testing
-url: "https://vsoch.github.io" # the base hostname & protocol for your site
+# Domain the site is published on
+url: "https://brathenning.github.io"
 
 # Social (First three Required)
-repo: "https://github.com/vsoch/docsy-jekyll"
-github_user: "vsoch"
-github_repo: "docsy-jekyll"
+repo: "https://github.com/Brathenning/Signature-Sound-Vienna-.github.io"
+github_user: "Brathenning"
+github_repo: "Signature-Sound-Vienna-.github.io"
 github_branch: "master"
 
-# Optional
-twitter: vsoch
-linkedin: vsochat
-dockerhub: vanessa
+# Optional: twitter, linkedin (shown in the footer)
 
 # These options are used to configure the locations of your version history when you want to serve versioned documents
 version_params:
   version_menu: "Release"
   version_dir: Archive
   tocversion_dir: versions
-  versioning: true
+  versioning: false
 
   # Disable so older versions cannot be searched
   allow_search: true  
@@ -58,7 +54,7 @@ version_params:
     - Previous
 
 # Should there be feedback buttons at the bottom of pages?
-feedback: true
+feedback: false
 
 # Link to a privacy policy in footer, uncomment and define if wanted
 # privacy: https://domain.com/privacy

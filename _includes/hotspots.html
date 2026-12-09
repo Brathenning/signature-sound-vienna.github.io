@@ -1,0 +1,36 @@
+{% comment %}
+  Annotated screenshot with numbered, clickable hotspots.
+
+  Usage:
+    {% include hotspots.html data="main-view" image="assets/img/docs/main-view.png" alt="The main view" %}
+
+  - data:  name of a file in _data/hotspots/ (without .yml)
+  - image: path to the screenshot (relative to the site root, no leading slash).
+           Leave it out to show a grey placeholder while the screenshot is missing.
+  - alt:   alt text for the screenshot
+
+  Each entry in the data file has:
+    x, y   position of the marker in percent of the image width/height
+    label  short name shown in the legend
+    url    link target (relative to the site root, no leading slash)
+    text   optional one-line explanation shown in the legend
+{% endcomment %}
+{% assign spots = site.data.hotspots[include.data] %}
+<figure class="hotspots">
+  <div class="hotspots__stage">
+    {% if include.image %}
+      <img src="{{ site.baseurl }}/{{ include.image }}" alt="{{ include.alt | default: 'Annotated screenshot' }}">
+    {% else %}
+      <div class="hotspots__placeholder">Screenshot missing: {{ include.alt | default: include.data }}</div>
+    {% endif %}
+    {% for spot in spots %}
+      <a class="hotspots__marker" style="left: {{ spot.x }}%; top: {{ spot.y }}%;"
+         href="{{ site.baseurl }}/{{ spot.url }}" title="{{ spot.label }}">{{ forloop.index }}</a>
+    {% endfor %}
+  </div>
+  <ol class="hotspots__legend">
+    {% for spot in spots %}
+      <li><a href="{{ site.baseurl }}/{{ spot.url }}"><strong>{{ spot.label }}</strong></a>{% if spot.text %}: {{ spot.text }}{% endif %}</li>
+    {% endfor %}
+  </ol>
+</figure>

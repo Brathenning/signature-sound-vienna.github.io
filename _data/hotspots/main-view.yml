@@ -1,0 +1,52 @@
+# Hotspots for the interface tour (_docs/getting-started/interface-tour.md).
+# x / y are percentages of the screenshot's width / height. Adjust them once the real screenshot exists.
+- x: 8
+  y: 15
+  label: Sidebar
+  url: docs/user-guide/main-view#switching-recordings
+  text: show, hide and switch recordings
+- x: 8
+  y: 45
+  label: Playback controls
+  url: docs/user-guide/main-view#playback
+  text: play, pause, zoom, scroll mode
+- x: 8
+  y: 70
+  label: Files
+  url: docs/user-guide/recordings-and-groups
+  text: manage recordings and groups
+- x: 8
+  y: 88
+  label: Tools
+  url: docs/user-guide/markers
+  text: markers, close listening, corrections
+- x: 50
+  y: 10
+  label: Grouping tabs
+  url: docs/user-guide/recordings-and-groups#grouping-tabs
+- x: 55
+  y: 40
+  label: Waveforms
+  url: docs/user-guide/main-view#view-options
+  text: one row per recording, aligned in time
+- x: 55
+  y: 20
+  label: Score row
+  url: docs/user-guide/score-integration
+  text: only with a score
+- x: 55
+  y: 92
+  label: Annotation ribbon
+  url: docs/user-guide/annotations
+- x: 97
+  y: 30
+  label: Annotation drawer
+  url: docs/user-guide/annotations
+- x: 97
+  y: 45
+  label: Settings
+  url: docs/user-guide/main-view#settings
+- x: 90
+  y: 5
+  label: Save data
+  url: docs/user-guide/main-view#saving-undo-and-redo
